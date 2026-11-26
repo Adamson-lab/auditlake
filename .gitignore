@@ -1,0 +1,6 @@
+out/
+samples/
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate*
